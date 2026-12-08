@@ -1,20 +1,21 @@
-﻿# Python
+﻿
+# Arquivos temporários do Python
 **/__pycache__/
 **/*.py[cod]
 *.py[cod]
 
-# Virtual environments
+# Ambientes virtuais
 **/.venv/
 **/venv/
 **/env/
 
-# Test cache
+# Cache dos testes
 **/.pytest_cache/
 
-# IDEs
+# Editores e ambientes de desenvolvimento
 .vscode/
 .idea/
 
-# Operating system
+# Arquivos do sistema operacional
 .DS_Store
 Thumbs.db

@@ -19,3 +19,6 @@
 # Arquivos do sistema operacional
 .DS_Store
 Thumbs.db
+
+# Modelo YOLO baixado automaticamente
+yolo11n.pt
